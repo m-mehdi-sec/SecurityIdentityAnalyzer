@@ -50,6 +50,15 @@ SecurityIdentityAnalyzer/
 
 The output directory and report files are generated automatically during execution.
 
+### Project Files
+
+| File | Description |
+|---|---|
+| [analyze.ps1](scripts/analyze.ps1) | Main security analysis script |
+| [users.csv](input/users.csv) | Simulated user account data |
+| [events.json](input/events.json) | Simulated authentication events |
+| [DEVELOPMENT.md](docs/DEVELOPMENT.md) | Development history and verification results |
+
 ## Requirements
 
 - PowerShell 7.5 or later
@@ -351,8 +360,6 @@ Additional controlled scenarios were used during development to evaluate:
 - Execution from different working directories
 - PowerShell syntax validation
 
-For development issues, corrective actions and detailed verification results, see [Development and Verification](docs/DEVELOPMENT.md).
-
 ## Known Limitations
 
 - R4 and R9 evaluate authentication events across the entire input dataset without a defined time window.
@@ -380,8 +387,6 @@ AI-generated changes were reviewed against the intended detection logic and veri
 Development issues were investigated and corrected individually to preserve existing functionality and avoid unnecessary complexity.
 
 AI-generated suggestions and test results were not treated as sufficient evidence without reviewing the relevant implementation and independently verifying the final behavior.
-
-For documented development issues and verification results, see [Development and Verification](docs/DEVELOPMENT.md).
 
 ## Version
 
