@@ -1,0 +1,19 @@
+# Generated reports and logs
+output/
+*.log
+
+# Temporary and backup files
+*.tmp
+*.bak
+
+# Local configuration and secrets
+.env
+.env.*
+secrets/
+
+# Local editor settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
